@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aiden. dạy IELTS — Lớp IELTS Online Nhóm Nhỏ (1–6 đến 1–8) &amp; Kèm 1–1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..800;1,17..18,400..800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #ffffff;
+      --grid-line: #d4dce0;
+      --viewport: #e9e4dc;
+      --slate: #24363a;
+      --charcoal: #3c3c3c;
+      --mist: #5b6e72;
+      --cream: #faf0e6;
+      --peach: #f4dcc0;
+      --honey: #f0cf85;
+      --honey-hover: #e7be62;
+      --rose: #e3a196;
+      --amber: #c98849;
+      --terra: #9a5228;
+      --sage: #2f7d6d;
+      --sage-soft: #eef7f4;
+      --correct: #16a34a;
+      --correct-bg: #dcfce7;
+      --border: #d8cfc4;
+      --shadow-card: 0 10px 28px rgba(36, 54, 58, 0.06);
+      --shadow-sheet: 0 22px 60px rgba(36, 54, 58, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--viewport);
+      color: var(--charcoal);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+    }
+
+    .page-shell {
+      max-width: 1140px;
+      margin: 0 auto;
+      background-color: var(--bg-paper);
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 40px 40px;
+      border-radius: 24px;
+      box-shadow: var(--shadow-sheet);
+      position: relative;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+    }
+
+    .inner {
+      position: relative;
+      z-index: 1;
+      padding: 28px 44px 44px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 24px;
+      background: rgba(255, 255, 255, 0.97);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow-card);
+      flex-wrap: wrap;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+    }
+    .brand-logo {
+      height: 56px;
+      width: auto;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--slate);
+      font-size: 14.5px;
+      font-weight: 700;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover {
+      color: var(--terra);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--honey);
+      color: var(--charcoal);
+      border: 1.5px solid var(--amber);
+      border-radius: 12px;
+      padding: 12px 22px;
+      font-size: 15px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 3px 0 rgba(201, 136, 73, 0.35);
+      transition: transform 0.12s ease, background-color 0.15s ease;
+    }
+    .btn-primary:hover {
+      background: var(--honey-hover);
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      color: var(--slate);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 20px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .btn-secondary:hover {
+      background: var(--cream);
+      border-color: var(--amber);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: stretch;
+      padding: 28px 0 32px;
+      border-bottom: 1.5px solid #e7dfd4;
+    }
+    .hero-content {
+      background: rgba(255, 255, 255, 0.97);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 30px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--sage-soft);
+      color: var(--sage);
+      border: 1px solid #b7d7cc;
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.18;
+      color: var(--slate);
+      margin-bottom: 16px;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: #465559;
+      margin-bottom: 24px;
+      max-width: 580px;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+    .hero-metrics {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .metric-pill {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--slate);
+    }
+    .metric-pill strong {
+      color: var(--terra);
+    }
+    .hero-visual {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      text-align: center;
+    }
+    .hero-visual img {
+      width: 100%;
+      max-width: 340px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    .hero-caption {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--mist);
+    }
+
+    .section {
+      padding: 36px 0;
+      border-bottom: 1.5px solid #e7dfd4;
+    }
+    .section:last-of-type {
+      border-bottom: none;
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .sec-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--cream);
+      color: var(--terra);
+      border: 1.5px solid #dfc8ad;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .sec-eyebrow {
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--mist);
+      text-transform: uppercase;
+    }
+    .section-header-box {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.97);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-card);
+    }
+    .sec-title {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--slate);
+      margin-bottom: 0;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+    }
+    .cred-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+    .cred-list li {
+      padding-left: 18px;
+      position: relative;
+      font-size: 15px;
+    }
+    .cred-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--terra);
+    }
+    .score-box {
+      background: #fdf8ef;
+      border: 1.5px solid #e6cca3;
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .score-title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--terra);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .score-big {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--slate);
+      margin-bottom: 8px;
+    }
+    .score-splits {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .split-chip {
+      background: #ffffff;
+      border: 1px solid #e6cca3;
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .split-chip span {
+      display: block;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--slate);
+    }
+    .exp-list {
+      list-style: disc;
+      padding-left: 18px;
+      font-size: 14px;
+      color: #465559;
+    }
+    .exp-list li {
+      margin-bottom: 6px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .feature-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .tone-0 { background: #fdf8ef; border: 1.5px solid #e6cca3; color: var(--terra); }
+    .tone-1 { background: #f4f8f6; border: 1.5px solid #b7d7cc; color: var(--sage); }
+    .tone-2 { background: #fdf3f1; border: 1.5px solid #e7bdb6; color: #9f3e32; }
+    .card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--slate);
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14.5px;
+      color: #465559;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .course-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .course-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .sage-tag {
+      display: inline-block;
+      background: var(--sage);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .course-meta {
+      display: grid;
+      gap: 7px;
+      font-size: 14.5px;
+      color: #465559;
+    }
+    .course-meta strong {
+      color: var(--slate);
+    }
+    .tuition-box {
+      background: var(--cream);
+      border: 1.5px solid #e6cca3;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--slate);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tuition-box .price {
+      color: var(--terra);
+      font-weight: 800;
+    }
+    .schedule-pill {
+      display: inline-block;
+      background: #f7f5f2;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--mist);
+    }
+
+    .result-badge {
+      display: inline-block;
+      background: var(--correct-bg);
+      color: #14532d;
+      border: 1px solid #86efac;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 12.5px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .step-card {
+      background: #fdf8ef;
+      border: 1.5px solid #e6cca3;
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .step-num {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--terra);
+      margin-bottom: 6px;
+    }
+    .step-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--slate);
+      margin-bottom: 4px;
+    }
+    .contact-banner {
+      background: var(--cream);
+      border: 1.5px solid var(--amber);
+      border-radius: 18px;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .contact-info h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--slate);
+      margin-bottom: 6px;
+    }
+    .contact-info p {
+      font-size: 15px;
+      color: var(--charcoal);
+    }
+    .contact-info a {
+      color: var(--terra);
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 20px;
+      padding: 16px 24px;
+      background: rgba(255, 255, 255, 0.97);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--mist);
+    }
+
+    @media (max-width: 900px) {
+      .inner { padding: 22px 20px 32px; }
+      .hero, .profile-grid, .grid-3, .grid-2, .steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 { font-size: 31px; }
+      .nav-links { display: none; }
+    }
+
+    .proof-row {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .proof-thumb {
+      width: 92px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      cursor: zoom-in;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      background: #f7f5f2;
+    }
+    .proof-thumb:hover {
+      transform: scale(1.04);
+      border-color: var(--amber);
+    }
+    .quote-text {
+      margin-top: 8px;
+      font-style: italic;
+      color: var(--slate);
+      background: var(--cream);
+      border-left: 3px solid var(--amber);
+      padding: 8px 12px;
+      border-radius: 0 10px 10px 0;
+      font-size: 13.5px;
+    }
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(36, 54, 58, 0.85);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 90vh;
+      border-radius: 14px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+      background: #ffffff;
+    }
+
+    .hero-portrait {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 2px solid var(--border);
+      display: block;
+      margin: 0 auto 12px;
+    }
+    .cert-preview {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fdf8ef;
+      border: 1.5px solid #e6cca3;
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+    .cert-thumb {
+      width: 68px;
+      height: 94px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      cursor: zoom-in;
+      flex-shrink: 0;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      background: #ffffff;
+    }
+    .cert-thumb:hover {
+      transform: scale(1.04);
+      border-color: var(--amber);
+    }
+    .cert-meta {
+      font-size: 13px;
+      color: #465559;
+      line-height: 1.45;
+    }
+    .cert-meta strong {
+      display: block;
+      color: var(--slate);
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+
+    <div class="inner">
+      <header class="topbar">
+        <a class="brand-link" href="#">
+          <img class="brand-logo" src="assets/aiden-logo-transparent.png" alt="Aiden. dạy IELTS" />
+        </a>
+        <nav class="nav-links">
+          <a href="#giang-vien">Giảng viên</a>
+          <a href="#phuong-phap">Phương pháp</a>
+          <a href="#khoa-hoc">Khóa học</a>
+          <a href="#ket-qua">Kết quả</a>
+          <a href="#dang-ky">Đăng ký</a>
+        </nav>
+        <a class="btn-primary" href="#dang-ky">Đăng ký kiểm tra đầu vào</a>
+      </header>
+
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow" style="align-self:flex-start;">Lớp IELTS Online Nhóm Nhỏ (1–6 đến 1–8) &amp; Kèm 1–1</span>
+          <h1>Học IELTS thực chất cùng Thạc sĩ TESOL — tương tác trực tiếp như phòng thi máy.</h1>
+          <p class="hero-sub">
+            Giảng dạy trực tiếp bởi <strong>Ngoc-Tu (Aiden) Le</strong> · IELTS 8.0 Overall · Thạc sĩ TESOL (Nottingham Trent University, UK). Sĩ số giới hạn 6–8 học viên, sửa bài sát sao từng buổi.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#dang-ky">Đăng ký kiểm tra đầu vào</a>
+            <a class="btn-secondary" href="#khoa-hoc">Xem các khóa học</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-pill"><strong>IELTS 8.0</strong> Overall (IDP 2024)</div>
+            <div class="metric-pill"><strong>MA TESOL</strong> Pass with Commendation (UK)</div>
+            <div class="metric-pill"><strong>Sĩ số 1–6 / 1–8</strong> Sửa bài trực tiếp</div>
+          </div>
+        </div>
+        <div class="hero-visual" style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
+          <img class="hero-portrait" style="object-fit:contain; background:#ffffff; padding:16px;" src="assets/aiden-logo-square.png" alt="Logo Aiden. dạy IELTS" />
+          <div class="hero-caption">Ngoc-Tu (Aiden) Le · Thạc sĩ TESOL (UK) · IELTS 8.0 Overall</div>
+        </div>
+      </section>
+
+      <section class="section" id="giang-vien">
+        <div class="section-header-box">
+          <div class="sec-head">
+          <span class="sec-num">1</span>
+          <span class="sec-eyebrow">Mình là ai?</span>
+        </div>
+        <h2 class="sec-title">Ngoc-Tu (Aiden) Le — Giảng viên IELTS độc lập</h2>
+        </div>
+        <div class="profile-grid">
+          <div class="card">
+            <h3 style="margin-bottom:14px;">Bằng cấp &amp; Chuyên môn sư phạm</h3>
+            <ul class="cred-list">
+              <li><strong>Thạc sĩ TESOL (Master of Arts — Pass with Commendation):</strong> Nottingham Trent University, UK (tốt nghiệp 10/2025).</li>
+              <li><strong>Cử nhân Ngôn ngữ Anh (Chuyên ngành Biên–Phiên dịch):</strong> Trường Đại học Ngoại ngữ – Đại học Đà Nẵng (2019–2023).</li>
+              <li><strong>Chứng chỉ bổ trợ:</strong> VSTEP C1, HSK 2, Chứng chỉ Tin học ứng dụng.</li>
+              <li><strong>Minh bạch hồ sơ:</strong> Bằng Thạc sĩ UK, Chứng chỉ IELTS Academic chính thức và hồ sơ LinkedIn công khai.</li>
+            </ul>
+            <div class="cert-preview">
+              <img class="cert-thumb" src="assets/adh-ielts-certificate.jpg" alt="Chứng chỉ IELTS Academic 8.0 của Ngoc-Tu (Aiden) Le" onclick="openLightbox(this.src)" />
+              <div class="cert-meta">
+                <strong>Chứng chỉ IELTS Academic 8.0 (IDP)</strong>
+                Cấp ngày 26/12/2024 · Test Report Form chính thức (nhấp vào ảnh để xem phóng to).
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="score-box">
+              <div class="score-title">IELTS Academic 2024 (IDP)</div>
+              <div class="score-big">Overall 8.0 · CEFR C1</div>
+              <div class="score-splits">
+                <div class="split-chip">Listening<span>8.0</span></div>
+                <div class="split-chip">Reading<span>8.0</span></div>
+                <div class="split-chip">Writing<span>7.5</span></div>
+                <div class="split-chip">Speaking<span>7.5</span></div>
+              </div>
+            </div>
+            <h3 style="font-size:15.5px; margin-bottom:8px;">Kinh nghiệm giảng dạy thực tế</h3>
+            <ul class="exp-list">
+              <li><strong>Marathon Education:</strong> IELTS Training Tutor (12/2023 – nay).</li>
+              <li><strong>SpeakWell by hocmai.vn:</strong> English Private Tutor (10/2022 – 08/2023).</li>
+              <li><strong>Preply &amp; Italki:</strong> Vietnamese Online Tutor (03/2022 – 05/2023).</li>
+              <li><strong>OxBridge English School:</strong> English Teaching Assistant (04/2022 – 10/2022).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="phuong-phap">
+        <div class="section-header-box">
+          <div class="sec-head">
+          <span class="sec-num">2</span>
+          <span class="sec-eyebrow">Học với Aiden có gì vui?</span>
+        </div>
+        <h2 class="sec-title">3 điểm khác biệt trong mỗi buổi học</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="feature-badge tone-0">1</span>
+            <h3>Chơi game tương tác</h3>
+            <p>Ôn tập từ vựng học thuật, ngữ pháp và cấu trúc nối câu qua trò chơi trực tiếp ngay trong giờ học.</p>
+          </div>
+          <div class="card">
+            <span class="feature-badge tone-1">2</span>
+            <h3>Thi thử 80% giống thi thật</h3>
+            <p>Giao diện luyện đề Reading và Listening mô phỏng sát phòng thi IELTS trên máy tính, giúp làm quen áp lực thời gian.</p>
+          </div>
+          <div class="card">
+            <span class="feature-badge tone-2">3</span>
+            <h3>Slides tương tác độc quyền</h3>
+            <p>Thiết kế trên nền vở ô ly gọn mắt với thao tác điền từ, kéo thả, highlight và ghi chú trực tiếp giúp hiểu bài nhanh.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="khoa-hoc">
+        <div class="section-header-box">
+          <div class="sec-head">
+          <span class="sec-num">3</span>
+          <span class="sec-eyebrow">Lộ trình &amp; Học phí minh bạch</span>
+        </div>
+        <h2 class="sec-title">Các khóa học đang mở đăng ký</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card course-card">
+            <div>
+              <div class="course-top">
+                <h3>Pre IELTS</h3>
+                <span class="sage-tag">Band 0 – 4.0</span>
+              </div>
+              <div class="course-meta" style="margin-top:12px;">
+                <div><strong>Đối tượng:</strong> Mới bắt đầu học IELTS hoặc còn hạn chế ở 4 kỹ năng Nghe – Nói – Đọc – Viết.</div>
+                <div><strong>Mục tiêu:</strong> Lấy gốc ngữ pháp và từ vựng tới level B1 CEFR, phát triển 4 kỹ năng cơ bản.</div>
+                <div><strong>Giáo trình:</strong> Mindset for IELTS Foundation.</div>
+                <div><strong>Thời lượng:</strong> 30 buổi (2 buổi/tuần) · <span class="schedule-pill">Lịch học: Đang cập nhật</span></div>
+              </div>
+            </div>
+            <div class="tuition-box">
+              <span>Học phí trọn khóa</span>
+              <span class="price">3.000.000 VNĐ (Nhóm) · 5.000.000 VNĐ (Kèm)</span>
+            </div>
+          </article>
+
+          <article class="card course-card">
+            <div>
+              <div class="course-top">
+                <h3>IELTS Lynx</h3>
+                <span class="sage-tag">Aim 4.5 – 5.0+</span>
+              </div>
+              <div class="course-meta" style="margin-top:12px;">
+                <div><strong>Đối tượng:</strong> Đã nắm vững ngữ pháp &amp; từ vựng level B1, làm quen dạng bài mức độ HIỂU.</div>
+                <div><strong>Mục tiêu:</strong> Listening &amp; Reading đạt tối thiểu 15–20/40 câu; Nói – Viết ở mức 4.5–5.0.</div>
+                <div><strong>Giáo trình:</strong> Complete IELTS Band 4.0–5.0.</div>
+                <div><strong>Thời lượng:</strong> 30 buổi (2 buổi/tuần) · <span class="schedule-pill">Lịch học: Đang cập nhật</span></div>
+              </div>
+            </div>
+            <div class="tuition-box">
+              <span>Học phí trọn khóa</span>
+              <span class="price">3.500.000 VNĐ (Nhóm) · 6.000.000 VNĐ (Kèm)</span>
+            </div>
+          </article>
+
+          <article class="card course-card">
+            <div>
+              <div class="course-top">
+                <h3>IELTS Tabby</h3>
+                <span class="sage-tag">Aim 5.5 – 6.5</span>
+              </div>
+              <div class="course-meta" style="margin-top:12px;">
+                <div><strong>Đối tượng:</strong> Đã nắm vững ngữ pháp &amp; từ vựng level B2, làm quen dạng bài mức độ VẬN DỤNG.</div>
+                <div><strong>Mục tiêu:</strong> Listening &amp; Reading đạt tối thiểu 20–25/40 câu; Nói – Viết ở mức 5.5–6.5.</div>
+                <div><strong>Giáo trình:</strong> Complete IELTS Band 5.0–6.5.</div>
+                <div><strong>Thời lượng:</strong> 24 buổi (2 buổi/tuần) · <span class="schedule-pill">Lịch học: Đang cập nhật</span></div>
+              </div>
+            </div>
+            <div class="tuition-box">
+              <span>Học phí trọn khóa</span>
+              <span class="price">4.000.000 VNĐ (Nhóm) · 6.600.000 VNĐ (Kèm)</span>
+            </div>
+          </article>
+
+          <article class="card course-card">
+            <div>
+              <div class="course-top">
+                <h3>Listen and Speak Easily</h3>
+                <span class="sage-tag">Level B1 – B2</span>
+              </div>
+              <div class="course-meta" style="margin-top:12px;">
+                <div><strong>Đối tượng:</strong> Học viên có năng lực tiếng đạt trình độ A2–B1 theo khung CEFR.</div>
+                <div><strong>Mục tiêu:</strong> Nâng cao Nghe – Nói giao tiếp trong công việc, học tập, đời sống; tự tin hội thoại hoặc thuyết trình.</div>
+                <div><strong>Giáo trình:</strong> Real Listening &amp; Speaking 3 (tài liệu được biên soạn lại).</div>
+                <div><strong>Thời lượng:</strong> 16 buổi (2 buổi/tuần) · <span class="schedule-pill">Lịch học: Đang cập nhật</span></div>
+              </div>
+            </div>
+            <div class="tuition-box">
+              <span>Học phí trọn khóa</span>
+              <span class="price">4.800.000 VNĐ</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="ket-qua">
+        <div class="section-header-box">
+          <div class="sec-head">
+            <span class="sec-num">4</span>
+            <span class="sec-eyebrow">Học viên nói gì?</span>
+          </div>
+          <h2 class="sec-title">Kết quả và phản hồi thực tế (2025–2026)</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <span class="result-badge">Overall 8.0 (L: 9.0 · R: 8.0 · W: 7.0 · S: 7.5)</span>
+            <h3>Cát Nguyên</h3>
+            <p>Writing đạt <strong>7.0</strong> (Task 1: TA 7 · CC 8 · LR 8 · GRA 7; Task 2: TR 8 · CC 8 · LR 8 · GRA 7) nhờ áp dụng phương pháp PEEL.</p>
+            <div class="quote-text">“Điểm TR Task 2 cải thiện dữ luôn, dùng phương pháp PEEL đó. Không ngờ điểm CC và LR từ lúc test đầu vào bị góp ý nhiều mà giờ trả điểm 8 luôn.”</div>
+            <div class="proof-row">
+              <img class="proof-thumb" src="assets/testimonials/cat-nguyen-score.jpg" alt="Bảng điểm IELTS Overall 8.0 của Cát Nguyên" onclick="openLightbox(this.src)" />
+              <img class="proof-thumb" src="assets/testimonials/cat-nguyen-feedback.png" alt="Feedback Writing của Cát Nguyên" onclick="openLightbox(this.src)" />
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="result-badge">5.0 Overall ngay lần thi đầu tiên · Thưởng 500.000 VNĐ</span>
+            <h3>Nguyễn Lê</h3>
+            <p>Xuất phát điểm A2 và ôn thi cấp tốc nhưng đạt mục tiêu <strong>5.0 Overall</strong> (Reading 5.0 · Writing 5.0) ngay lần thi đầu tiên (27/10/2025).</p>
+            <div class="quote-text">“Lúc anh dạy anh rất nhiệt tình, hỗ trợ hết mình. Lần đầu thi còn bỡ ngỡ với lại em thi gấp nhưng điểm này là 2 thầy trò cùng cố gắng nên em rất biết ơn anh.”</div>
+            <div class="proof-row">
+              <img class="proof-thumb" src="assets/testimonials/nguyen-le-feedback.png" alt="Feedback và bảng điểm 5.0 của Nguyễn Lê" onclick="openLightbox(this.src)" />
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="result-badge">Cải thiện Speaking Part 1–2–3 sau &lt; 1 tháng · Thưởng 500.000 VNĐ</span>
+            <h3>Nguyễn Ngô Bảo Hân</h3>
+            <p>Khắc phục tình trạng nói cụt ý ở Part 1 &amp; 3, nắm chắc cách take note Part 2 và sửa trực tiếp điểm yếu phát âm/lập luận (28/11/2025).</p>
+            <div class="quote-text">“Đồng hành chưa đầy 1 tháng nhưng em cải thiện khá nhiều cách brainstorm câu trả lời. Điều em thích nhất là anh giúp tìm ra lỗi sai, điểm yếu trong Speaking để cải thiện từ đó.”</div>
+            <div class="proof-row">
+              <img class="proof-thumb" src="assets/testimonials/bao-han-feedback.png" alt="Feedback Speaking của Nguyễn Ngô Bảo Hân" onclick="openLightbox(this.src)" />
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="result-badge">Writing Task 1: 7.0 (TA 7 · CC 7 · LR 7 · GRA 7)</span>
+            <h3>Ms. Khánh My</h3>
+            <p>Vượt qua nỗi sợ số liệu Writing Task 1, đạt đồng đều <strong>7.0</strong> ở cả 4 tiêu chí chấm điểm.</p>
+            <div class="quote-text">“Ôi thật sự là Task 1 dễ hơn thật, thi rồi mới ngẫm ra. Hồi xưa sợ số liệu này nọ, xong ai ngờ!”</div>
+            <div class="proof-row">
+              <img class="proof-thumb" src="assets/testimonials/khanh-my-feedback.jpg" alt="Feedback Writing Task 1 7.0 của Ms. Khánh My" onclick="openLightbox(this.src)" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="dang-ky">
+        <div class="section-header-box">
+          <div class="sec-head">
+          <span class="sec-num">5</span>
+          <span class="sec-eyebrow">Quy trình đăng ký</span>
+        </div>
+        <h2 class="sec-title">3 bước bắt đầu học cùng Aiden</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">Bước 1</div>
+            <div class="step-title">Đăng ký kiểm tra đầu vào</div>
+            <p style="font-size:14px; color:#465559;">Liên hệ qua Zalo hoặc Email để đặt lịch đánh giá trình độ 4 kỹ năng.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">Bước 2</div>
+            <div class="step-title">Xếp lớp đúng band</div>
+            <p style="font-size:14px; color:#465559;">Tư vấn lộ trình phù hợp: Pre IELTS, IELTS Lynx, IELTS Tabby hoặc Listen and Speak Easily.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">Bước 3</div>
+            <div class="step-title">Vào lớp &amp; nhận tài liệu</div>
+            <p style="font-size:14px; color:#465559;">Nhận lịch học chính thức và truy cập bộ slides HTML tương tác theo từng tuần.</p>
+          </div>
+        </div>
+
+        <div class="contact-banner">
+          <div class="contact-info">
+            <h3>Đăng ký kiểm tra đầu vào &amp; tư vấn lộ trình</h3>
+            <p>
+              SĐT / Zalo: <a href="tel:0825271167">0825 27 11 67</a> &nbsp;·&nbsp;
+              Email: <a href="mailto:tutor.tulengoc0099@gmail.com">tutor.tulengoc0099@gmail.com</a>
+            </p>
+          </div>
+          <a class="btn-primary" href="mailto:tutor.tulengoc0099@gmail.com?subject=Dang%20ky%20kiem%20tra%20dau%20vao%20IELTS">Gửi Email đăng ký ngay</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>Aiden. dạy IELTS — Ngoc-Tu (Aiden) Le</span>
+        <span>Google Sans · Grid Paper #FFFFFF · Charcoal #3C3C3C · Terra #9A5228 · Sage #2F7D6D</span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightbox-img" src="" alt="Minh chứng kết quả học viên" />
+  </div>
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+  </script>
+</body>
+</html>
