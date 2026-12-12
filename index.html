@@ -154,8 +154,7 @@
       grid-template-columns: 1.2fr 0.8fr;
       gap: 24px;
       align-items: stretch;
-      padding: 28px 0 32px;
-      border-bottom: 1.5px solid #e7dfd4;
+      padding: 24px 0 0;
     }
     .hero-content {
       background: rgba(255, 255, 255, 0.97);
@@ -239,11 +238,12 @@
     }
 
     .section {
-      padding: 36px 0;
-      border-bottom: 1.5px solid #e7dfd4;
-    }
-    .section:last-of-type {
-      border-bottom: none;
+      background: rgba(255, 255, 255, 0.97);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 30px;
+      margin-top: 28px;
+      box-shadow: var(--shadow-card);
     }
     .sec-head {
       display: flex;
@@ -273,13 +273,10 @@
       text-transform: uppercase;
     }
     .section-header-box {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.97);
-      border: 1.5px solid var(--border);
-      border-radius: 16px;
-      padding: 14px 22px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow-card);
+      display: block;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1.5px dashed #e5ded3;
     }
     .sec-title {
       font-size: 28px;
@@ -289,11 +286,10 @@
     }
 
     .card {
-      background: rgba(255, 255, 255, 0.96);
+      background: #fdfbf8;
       border: 1.5px solid var(--border);
       border-radius: 18px;
       padding: 22px 24px;
-      box-shadow: var(--shadow-card);
     }
 
     .profile-grid {
@@ -697,7 +693,7 @@
           </div>
         </div>
         <div class="hero-visual" style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
-          <img class="hero-portrait" style="object-fit:contain; background:#ffffff; padding:16px;" src="assets/aiden_potrait.jpg" alt="Lê Ngọc Tú (Aiden)" />
+          <img class="hero-portrait" style="object-fit:contain; background:#ffffff; padding:16px;" src="assets/aiden_potrait.jpg" alt="Chân dung của Ngoc-Tu (Aiden) Le" />
           <div class="hero-caption">Ngoc-Tu (Aiden) Le · Thạc sĩ TESOL (UK) · IELTS 8.0 Overall</div>
         </div>
       </section>
@@ -885,7 +881,7 @@
 
           <div class="card">
             <span class="result-badge">5.0 Overall ngay lần thi đầu tiên · Thưởng 500.000 VNĐ</span>
-            <h3>Nguyên Lê</h3>
+            <h3>Nguyễn Lê</h3>
             <p>Xuất phát điểm A2 và ôn thi cấp tốc nhưng đạt mục tiêu <strong>5.0 Overall</strong> (Reading 5.0 · Writing 5.0) ngay lần thi đầu tiên (27/10/2025).</p>
             <div class="quote-text">“Lúc anh dạy anh rất nhiệt tình, hỗ trợ hết mình. Lần đầu thi còn bỡ ngỡ với lại em thi gấp nhưng điểm này là 2 thầy trò cùng cố gắng nên em rất biết ơn anh.”</div>
             <div class="proof-row">
